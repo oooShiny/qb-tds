@@ -6522,5 +6522,19 @@
         "down": "1",
         "distance": "10",
         "id": 466
+    },
+    {
+        "season": "2026",
+        "week": "13",
+        "team": "LAR",
+        "opponent": "KAN",
+        "quarter": "2",
+        "yards_gained": "16",
+        "players_involved": "Max Klare",
+        "minutes": 8,
+        "seconds": 45,
+        "down": "1",
+        "distance": "10",
+        "id": 467
     }
 ]
