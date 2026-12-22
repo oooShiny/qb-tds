@@ -6536,5 +6536,33 @@
         "down": "1",
         "distance": "10",
         "id": 467
+    },
+    {
+        "season": "2026",
+        "week": "15",
+        "team": "LAR",
+        "opponent": "DAL",
+        "quarter": "3",
+        "yards_gained": "7",
+        "players_involved": "Kyren Williams",
+        "minutes": 0,
+        "seconds": 36,
+        "down": "1",
+        "distance": "7",
+        "id": 468
+    },
+    {
+        "season": "2026",
+        "week": "15",
+        "team": "LAR",
+        "opponent": "DAL",
+        "quarter": "4",
+        "yards_gained": "3",
+        "players_involved": "Konata Mumpfield",
+        "minutes": 5,
+        "seconds": 17,
+        "down": "2",
+        "distance": "3",
+        "id": 469
     }
 ]
